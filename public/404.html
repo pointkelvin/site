@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 · Point Kelvin</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;800&display=swap">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="band hero">
+  <h1>404</h1>
+  <div class="win" style="margin-top:32px">
+    <div class="bar"><i></i><i></i><i></i><span>guest@pointkelvin: ~</span></div>
+    <div class="term" style="min-height:0">
+      <div><span class="p">guest@pointkelvin:~$ </span>cd <span id="path"></span></div>
+      <div class="o">no such file or directory</div>
+      <div><span class="p">guest@pointkelvin:~$ </span><a href="/">cd ~</a><span class="cur"></span></div>
+    </div>
+  </div>
+</main>
+<script>document.getElementById("path").textContent=location.pathname</script>
+</body>
+</html>

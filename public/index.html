@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Point Kelvin</title>
+<meta name="description" content="Point Kelvin: personal projects, builds and experiments.">
+<meta name="theme-color" content="#06080b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;800&family=IBM+Plex+Sans:wght@400;500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav class="nav">
+  <a class="logo" href="#top"><span class="tl">~/</span><span id="logo">point_kelvin</span></a>
+  <div class="links">
+    <a href="#projects">projects</a>
+    <a href="#contact" id="navContact">contact</a>
+  </div>
+</nav>
+
+<header class="band hero" id="top">
+  <h1 id="name">Point Kelvin</h1>
+  <p class="tag" id="tagline">Personal projects, builds and experiments.</p>
+  <div class="win" aria-label="Terminal introduction">
+    <div class="bar"><i></i><i></i><i></i><span id="winTitle">guest@pointkelvin: ~</span></div>
+    <div class="term" id="term" aria-live="polite"></div>
+  </div>
+</header>
+
+<main class="band" id="projects">
+  <div class="head">
+    <h2>projects</h2>
+    <label class="search">
+      <span aria-hidden="true">grep</span>
+      <input id="q" type="search" placeholder="search projects" autocomplete="off" aria-label="Search projects">
+    </label>
+  </div>
+  <div class="chips" id="chips" role="toolbar" aria-label="Filter by tag"></div>
+  <div class="grid" id="grid"></div>
+  <p class="empty" id="empty" hidden></p>
+</main>
+
+<footer class="band foot" id="contact">
+  <h2>contact</h2>
+  <ul class="out" id="out"></ul>
+  <p class="small" id="copy"></p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+{
+  "site": {
+    "name": "Point Kelvin",
+    "logo": "point_kelvin",
+    "tagline": "Personal projects, builds and experiments. Company stuff later.",
+    "owner": "Jyothis Biju",
+    "handle": "jo",
+    "host": "pointkelvin",
+    "about": [
+      "cyber security student in melbourne.",
+      "building things on the side and putting them here."
+    ],
+    "links": [
+      {
+        "label": "email",
+        "url": "mailto:contact@pointkelvin.com",
+        "text": "contact@pointkelvin.com"
+      }
+    ]
+  },
+  "github": {
+    "org": "pointkelvin",
+    "hide": []
+  },
+  "projects": [
+    {
+      "title": "Raspberry Pi",
+      "status": "in progress",
+      "desc": "First Raspberry Pi setup. Build log and write-ups coming as it takes shape.",
+      "tags": [
+        "raspberry-pi",
+        "linux",
+        "hardware"
+      ],
+      "repo": "",
+      "link": "",
+      "date": "2026-12"
+    },
+    {
+      "title": "Haptic-first access",
+      "status": "planned",
+      "desc": "A silent, haptic-first output and authentication layer for blind and deafblind users that phones and other devices could build on. Screen readers speak sensitive info out loud; this keeps it private. Starts from why earlier haptic and braille attempts didn't stick.",
+      "tags": [
+        "accessibility",
+        "haptics",
+        "security",
+        "privacy"
+      ],
+      "repo": "",
+      "link": "",
+      "date": "2026-12"
+    },
+    {
+      "title": "pointkelvin.com",
+      "status": "in progress",
+      "desc": "This site. Plain HTML, CSS and JS served from Cloudflare Workers, with projects loaded from a JSON file and the GitHub org.",
+      "tags": [
+        "web",
+        "cloudflare"
+      ],
+      "repo": "site",
+      "link": "https://pointkelvin.com",
+      "date": "2026-12"
+    }
+  ]
+}
