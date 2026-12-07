@@ -2,13 +2,12 @@
   "site": {
     "name": "Point Kelvin",
     "logo": "point_kelvin",
-    "tagline": "Personal projects, builds and experiments. Company stuff later.",
+    "tagline": "Personal projects, builds and experiments.",
     "owner": "Jyothis Biju",
     "handle": "jo",
     "host": "pointkelvin",
     "about": [
-      "cyber security student in melbourne.",
-      "building things on the side and putting them here."
+      "things i'm building, breaking and figuring out."
     ],
     "links": [
       {
